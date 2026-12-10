@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:plant_link/models/register_model.dart';
 import 'package:plant_link/models/user_type_model.dart';
+import 'package:plant_link/pages/login_page.dart';
 import 'package:plant_link/widgets/app_colors_widget.dart';
 import 'package:plant_link/widgets/register_widget.dart';
 import 'package:plant_link/widgets/user_type_selector_widget.dart';
@@ -106,7 +107,11 @@ class _RegisterPageState extends State<RegisterPage> {
           style: TextStyle(fontSize: 13, color: AppColorsWidget.textMuted,),
         ),
         GestureDetector(
-          onTap: ()=> _showMessage('Login page coming soon'),
+          onTap: ()=> Navigator.push(
+          context, 
+          MaterialPageRoute(
+            builder: (_) => LoginPage()),
+        ),
           child: Text(
             'Login',
             style: TextStyle(
