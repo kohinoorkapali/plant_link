@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:plant_link/pages/login_page.dart';
+import 'package:plant_link/pages/onboarding_page.dart';
+
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
@@ -12,16 +13,16 @@ class _SplashPageState extends State<SplashPage> {
 
     void initState(){
       super.initState();
-      _goToLogin();
+      _goToOnboarding();
     }
-    Future<void> _goToLogin() async{
+    Future<void> _goToOnboarding() async{
       await Future.delayed(Duration(seconds: 3));
       if(!mounted) return;
       Navigator.pushReplacement(
         context,
         PageRouteBuilder(
           transitionDuration: Duration(milliseconds: 500),
-          pageBuilder: (_, __, ___) => LoginPage(),
+          pageBuilder: (_, __, ___) => OnboardingPage(),
           transitionsBuilder: (_, animation, __, child)=>
           FadeTransition(opacity: animation, child: child,)
         )
