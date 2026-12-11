@@ -20,7 +20,7 @@ class _SplashPageState extends State<SplashPage> {
       if(!mounted) return;
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (_)=> OnboardingPage());
+        MaterialPageRoute(builder: (_)=> OnboardingPage())
       );
     }
 
