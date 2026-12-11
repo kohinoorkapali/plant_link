@@ -20,12 +20,7 @@ class _SplashPageState extends State<SplashPage> {
       if(!mounted) return;
       Navigator.pushReplacement(
         context,
-        PageRouteBuilder(
-          transitionDuration: Duration(milliseconds: 500),
-          pageBuilder: (_, __, ___) => OnboardingPage(),
-          transitionsBuilder: (_, animation, __, child)=>
-          FadeTransition(opacity: animation, child: child,)
-        )
+        MaterialPageRoute(builder: (_)=> OnboardingPage());
       );
     }
 
