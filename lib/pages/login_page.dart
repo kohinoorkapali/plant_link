@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:plant_link/models/login_model.dart';
+import 'package:plant_link/pages/dashboard_page.dart';
 import 'package:plant_link/pages/register_page.dart';
 import 'package:plant_link/widgets/app_colors_widget.dart';
 import 'package:plant_link/widgets/login_widget.dart';
@@ -61,7 +62,11 @@ class _LoginPageState extends State<LoginPage> {
             LoginWidget(
               model: _model, 
               onForgotPassword: ()=> _showMessage('Forgot Password tapped'), 
-              onLoginSuccess: ()=> _showMessage('Logged in Successfully')
+              onLoginSuccess: (){
+                Navigator.pushReplacement(
+                  context, 
+                  MaterialPageRoute(builder: (_)=> DashboardPage()));
+              }
             ),
             SizedBox(height: 20,),
             _buildCreateAccountRow()
