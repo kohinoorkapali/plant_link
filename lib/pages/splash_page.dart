@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+
+import 'package:material_ui/material_ui.dart';
 import 'package:plant_link/pages/onboarding_page.dart';
 
 
@@ -23,6 +24,7 @@ class _SplashPageState extends State<SplashPage> {
         MaterialPageRoute(builder: (_)=> OnboardingPage())
       );
     }
+    
 
   @override
   Widget build(BuildContext context) {
