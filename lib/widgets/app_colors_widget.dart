@@ -8,5 +8,7 @@ class AppColorsWidget {
   static const Color toggleBackground = Color(0xFFEEF0EB);
   static const Color fieldFill = Color(0xFFFFF9F8);
   static const Color fieldBorder = Color(0xFFE6E0DD);
+  static const Color headerBackground = Color(0xFFEAF1E6);
+  static const Color star = Color(0xFF9A6A16);
   static const Color error = Color(0xFFC0392B);
 }
