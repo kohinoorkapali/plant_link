@@ -4,6 +4,9 @@ class PlantModel{
   final double rating;
   final int price;
   final int stock;
+  final Set<String> categories;
+  final String watering;
+  final String sunlight;
 
   const PlantModel({
     required this.name,
@@ -11,5 +14,8 @@ class PlantModel{
     required this.rating,
     required this.price,
     required this.stock,
+    this.categories = const{},
+    this.watering ='',
+    this.sunlight =''
   });
 }
