@@ -1,7 +1,7 @@
 
 import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:plant_link/pages/bottom_page/chat_pgae.dart';
+import 'package:plant_link/pages/bottom_page/chat_page.dart';
 import 'package:plant_link/pages/bottom_page/home_page.dart';
 import 'package:plant_link/pages/bottom_page/order_page.dart';
 import 'package:plant_link/pages/bottom_page/profile_page.dart';
@@ -21,7 +21,7 @@ class _DashboardPageState extends State<DashboardPage> {
     const HomePage(),
     const SearchPage(),
     const OrderPage(),
-    const ChatPgae(),
+    const ChatPage(),
     const ProfilePage(),
   ];
 
