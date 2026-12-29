@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
         scaffoldBackgroundColor: AppColorsWidget.background,
         colorScheme: ColorScheme.fromSeed(seedColor: AppColorsWidget.primary),
       ),
-      home: const SellerDashboardPage(),
+      home: const SplashPage(),
     );
   }
 }
